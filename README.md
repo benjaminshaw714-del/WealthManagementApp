@@ -1,4 +1,6 @@
-# Wealth Management
+I was tired of using a spreadsheet to track my expenses and going to different websites to do a financial checkup, so I created a one-stop shop for all of my financial needs. The goal is to update expenses once a month and update all the rest (income, taxes, & investments) once a year around tax season. More updates to come as my financial picture evolves.
+
+# Wealth Management/Tracking App
 
 A local-first personal finance dashboard that reconciles cash activity and
 investment performance through a clear mass-balance model:
